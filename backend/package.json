@@ -1,0 +1,20 @@
+{
+  "name": "api-taller",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:migrate": "npx prisma migrate dev"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@prisma/client": "6.18.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "prisma": "6.18.0",
+    "nodemon": "^3.1.0"
+  }
+}
